@@ -116,5 +116,12 @@ $Xmen = @('Wolverine', 'Cyclops', 'Professor X', 'Gambit', 'Dr. Jean Grey', 'Sto
 $counter = 0
 while ($counter -ne $Xmen.Length) {
     Write-Host $Xmen[$counter]
+    $Xmen[$counter].Length
     $counter++
 }
+
+$counter = 0
+Do {
+    Write-Host $Xmen[$counter] 'is a mutant!'
+    $counter++
+}while ($counter -ne $Xmen.Length) 
