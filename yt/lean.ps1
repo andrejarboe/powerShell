@@ -61,3 +61,9 @@ $Fellowship.set_Item('Dwarf', 'Bilbo')
 $Fellowship.Remove('Dwarf')
 $Fellowship
 
+Write-Host 'What is your favorite gaming system?'
+Write-Host '1. option 1'
+Write-Host '2. option 2'
+Write-Host '3. option 3'
+Write-Host '4. option 4'
+$FavSystem = Read-Host -Prompt "What is your favorite gaming system?"
