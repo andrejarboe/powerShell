@@ -100,3 +100,21 @@ Switch($House){
     }
 }
 
+$HaloPeeps = @('Master Chief', 'Cortana', 'Captin Keys', 'Flood', 'Sgt. Johnson', 'ODST', 'Arbby')
+
+for($counter = 0; $counter -le $HaloPeeps.Length -1; $counter++ ){
+    Write-Host "Holy smokes, it's " $HaloPeeps[$counter]   
+}
+
+Write-Host "*******************"
+
+foreach($peep in $HaloPeeps){
+    Write-Host $peep "has arrived!!!"
+}
+
+$Xmen = @('Wolverine', 'Cyclops', 'Professor X', 'Gambit', 'Dr. Jean Grey', 'Storm')
+$counter = 0
+while ($counter -ne $Xmen.Length) {
+    Write-Host $Xmen[$counter]
+    $counter++
+}
