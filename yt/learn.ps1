@@ -73,4 +73,16 @@ $PokemonCaught = '908'
 
 if ($PokemonCaught -eq 908){
     Write-Host 'Your a Pokemon Master!'
+} Else {
+    Write-Host 'Go Catch More'
 }
+
+$PokemonNum = 320
+if ($PokemonNum -ge 1 -and $PokemonNum -le 151){
+    Write-Host "Your Pokemon is from Kanto!"
+} elseif ($PokemonNum -ge 152 -and $PokemonNum -le 251) {
+    Write-Host "Your Pokemon is from Johto!"
+} elseif ($PokemonNum -ge 252 -and $PokemonNum -le 386) {
+    Write-Host "Your Pokemon is from Hoenn!"
+}
+
