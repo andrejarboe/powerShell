@@ -17,3 +17,47 @@ $characterName = "Tommy"
 $characterName | Out-File ./force.txt
 
 $characterName.GetType()
+
+$characterName | Select-Object -Property * 
+
+Get-Member -InputObject $characterName 
+
+$Jedi = @('Obi-Won Kenobi', 'Luke Skywalker', 'Yoda', 'Mace Windu')
+
+$Jedi
+
+$Jedi.GetType()
+
+$Jedi[0]
+$Jedi[1]
+$Jedi[2]
+$Jedi[3]
+$Jedi[3].Length
+
+$Jedi += 'Qui-Gon Jin'
+$Jedi[4]
+
+
+$FellowshipBeta = @{
+    key1 = 'item 1';
+    key2 = 'item 2'
+}
+
+$FellowshipBeta
+
+$Fellowship = @{
+    "Wizard" = 'Gandalf';
+    'Hobbit' = 'Frodo';
+    'Elf' = 'Legolas'
+}
+
+$Fellowship
+
+$Fellowship.Add('Dwarf', 'Gimli')
+$Fellowship
+
+$Fellowship.set_Item('Dwarf', 'Bilbo') 
+
+$Fellowship.Remove('Dwarf')
+$Fellowship
+
