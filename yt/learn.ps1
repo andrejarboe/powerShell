@@ -67,3 +67,10 @@ Write-Host '2. option 2'
 Write-Host '3. option 3'
 Write-Host '4. option 4'
 $FavSystem = Read-Host -Prompt "What is your favorite gaming system?"
+
+
+$PokemonCaught = '908'
+
+if ($PokemonCaught -eq 908){
+    Write-Host 'Your a Pokemon Master!'
+}
