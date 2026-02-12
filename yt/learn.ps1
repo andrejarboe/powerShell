@@ -86,3 +86,17 @@ if ($PokemonNum -ge 1 -and $PokemonNum -le 151){
     Write-Host "Your Pokemon is from Hoenn!"
 }
 
+$House = "stark"
+Switch($House){
+    "Targaryen" {
+        Write-Host "You're Crazy!!!";
+        break
+    }"Lannister" {
+        Write-Host "You always pay your debts";
+        break
+    }"Stark" {
+        Write-Host "The King of THe North!!!";
+        break
+    }
+}
+
