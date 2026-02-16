@@ -66,7 +66,7 @@ Write-Host '1. option 1'
 Write-Host '2. option 2'
 Write-Host '3. option 3'
 Write-Host '4. option 4'
-$FavSystem = Read-Host -Prompt "What is your favorite gaming system?"
+# $FavSystem = Read-Host -Prompt "What is your favorite gaming system?"
 
 
 $PokemonCaught = '908'
@@ -122,6 +122,28 @@ while ($counter -ne $Xmen.Length) {
 
 $counter = 0
 Do {
-    Write-Host $Xmen[$counter] 'is a mutant!'
-    $counter++
+    Write-Host $Xmen[$counter] 'is a mutant!';
+    $counter++;
 }while ($counter -ne $Xmen.Length) 
+
+function Test-Spacex {
+    [CmdletBinding()] #turns into adv. function
+    param(
+        [Parameter(Mandatory)]
+        [int32]$PingCount 
+    )
+    Test-Connection 10.25.48.39 -Count $PingCount;
+    # Write-Error -Message "Its a Trap!!!" -ErrorAction Stop
+}
+
+Test-Spacex
+
+# try {
+#     Test-Spacex -ErrorAction Stop;
+# } catch {
+#     Write-Output "Launch problem!" Write-Output $_
+# }
+
+New-Item -path /home/andre/dev/code/powerShell/yt/ewok.txt -type "file" -value "praise C3PO!"
+
+New-Item
