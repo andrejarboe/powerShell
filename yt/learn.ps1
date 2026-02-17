@@ -144,6 +144,14 @@ Test-Spacex
 #     Write-Output "Launch problem!" Write-Output $_
 # }
 
+# new file
 New-Item -path /home/andre/dev/code/powerShell/yt/ewok.txt -type "file" -value "praise C3PO!"
 
-New-Item
+# new directory  
+New-Item -path /home/andre/dev/code/powerShell/yt/ -name "deathstar" -type Directory
+
+Remove-Item -Path /home/andre/dev/code/powerShell/yt/ewok.txt
+
+Test-Path "C:\home\andre\dev\code\powerShell\yt\"
+Test-Path "C:/home/andre/dev/code/powerShell/yt/"
+Test-Path "/home/andre/dev/code/powerShell/yt/"
