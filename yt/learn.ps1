@@ -149,9 +149,13 @@ New-Item -path /home/andre/dev/code/powerShell/yt/ewok.txt -type "file" -value "
 
 # new directory  
 New-Item -path /home/andre/dev/code/powerShell/yt/ -name "deathstar" -type Directory
+New-Item -path /home/andre/dev/code/powerShell/yt/deathstar/ -name "force.txt" -type File
 
 Remove-Item -Path /home/andre/dev/code/powerShell/yt/ewok.txt
 
 Test-Path "C:\home\andre\dev\code\powerShell\yt\"
 Test-Path "C:/home/andre/dev/code/powerShell/yt/"
 Test-Path "/home/andre/dev/code/powerShell/yt/"
+Test-Path "/home/andre/dev/code/powerShell/yt/force.txt"
+
+Rename-Item -Path /home/andre/dev/code/powerShell/yt/deathstar/force.txt -NewName forceWithme.txt
